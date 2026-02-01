@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Manisha ❤️</title>
+    <style>
+        body { 
+            text-align: center; 
+            font-family: 'Comic Sans MS', cursive, sans-serif; 
+            background-color: #fff0f5; 
+            margin: 0;
+            overflow: hidden;
+        }
+        .container { margin-top: 15vh; }
+        h1 { color: #ff1493; font-size: 2.5rem; text-shadow: 2px 2px #ffb6c1; }
+        .buttons { margin-top: 40px; position: relative; height: 300px; }
+        
+        button { 
+            padding: 15px 40px; 
+            font-size: 1.5rem; 
+            cursor: pointer; 
+            border-radius: 50px; 
+            border: none; 
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+        
+        #yesBtn { background-color: #ff4d4d; color: white; }
+        #noBtn { 
+            background-color: #808080; 
+            color: white; 
+            position: absolute; 
+            left: 55%;
+            transition: 0.1s; 
+        }
+        .gif { width: 250px; border-radius: 20px; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExOHpndWp3ZzZqZzR6ZzR6ZzR6ZzR6ZzR6ZzR6ZzR6ZzR6ZzR6JmVwPXYxX2ludGVybmFsX2dpZl9ieV9pZCZjdD1z/cLS1cfxvGOPVpf9g3y/giphy.gif" class="gif">
+    <h1>Manisha, will u be mine Valentine? 🌷</h1>
+    
+    <div class="buttons">
+        <button id="yesBtn" onclick="celebrate()">Yes</button>
+        <button id="noBtn" onmouseover="moveButton()">No</button>
+    </div>
+</div>
+
+<script>
+    function moveButton() {
+        const x = Math.random() * (window.innerWidth - 100);
+        const y = Math.random() * (window.innerHeight - 100);
+        const noBtn = document.getElementById('noBtn');
+        noBtn.style.left = x + 'px';
+        noBtn.style.top = y + 'px';
+    }
+
+    function celebrate() {
+        alert('YAY! I knew it Manisha! ❤️ You just made my day! 🥰');
+        window.location.href = "https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNDYyYjRjYjRiYjRiYjRiYjRiYjRiYjRiYjRiYjRiYjRiYjRiYjRiJmVwPXYxX2ludGVybmFsX2dpZl9ieV9pZCZjdD1n/l41lH4ADDRyfbG8XC/giphy.gif";
+    }
+</script>
+
+</body>
+</html>
